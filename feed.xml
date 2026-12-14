@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel><title>Road to America 퇴근길 영어 라디오</title><link>https://jongkownshin.github.io/rta-radio-7f3k9q2m/</link><language>ko</language>
+<description>매일 저녁 새 화. 영어 문장, 한국어 해석, 문법과 발음 해설.</description>
+<itunes:author>Road to America</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
+<itunes:image href="https://jongkownshin.github.io/rta-radio-7f3k9q2m/cover.jpg"/><itunes:category text="Education"/>
+<item><title>1화: The Interview Call</title><description>잠옷 바지 차림으로 미국 회사 화상 면접을 보는 지호. 고양이 김치가 키보드를 밟고 지나간다. 핵심 표현: I'm excited about the opportunity / walk me through / I'm a quick learner</description>
+<enclosure url="https://jongkownshin.github.io/rta-radio-7f3k9q2m/episodes/road-to-america-ep001.mp3" length="3493911" type="audio/mpeg"/><guid isPermaLink="false">rta-ep001</guid><pubDate>Mon, 14 Dec 2026 14:00:00 +0900</pubDate>
+<itunes:duration>435</itunes:duration><itunes:episode>1</itunes:episode></item>
+</channel></rss>
