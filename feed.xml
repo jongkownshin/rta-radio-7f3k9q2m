@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
-<channel><title>Road to America 퇴근길 영어 라디오</title><link>https://jongkownshin.github.io/rta-radio-7f3k9q2m/</link><language>ko</language><lastBuildDate>Thu, 17 Dec 2026 09:54:37 +0000</lastBuildDate>
+<channel><title>Road to America 퇴근길 영어 라디오</title><link>https://jongkownshin.github.io/rta-radio-7f3k9q2m/</link><language>ko</language><lastBuildDate>Fri, 18 Dec 2026 09:54:29 +0000</lastBuildDate>
 <description>매일 저녁 새 화. 영어 문장, 한국어 해석, 문법과 발음 해설.</description>
 <itunes:author>Road to America</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
 <itunes:image href="https://jongkownshin.github.io/rta-radio-7f3k9q2m/cover.jpg"/><itunes:category text="Education"/>
-<item><title>5화: The Paper Mountain</title><description>비자 서류 상자가 도착하고 김치는 그 위에서 잠든다. 인사팀 마리아와 첫 통화. 핵심 표현: Could you clarify? / Just to confirm / I'll keep you posted</description>
+<item><title>6화: Goodbye, Seoul Team</title><description>서울 회사 마지막 날 송별 점심. 프린터 농담과 김치를 위한 작은 카우보이 모자 선물. 핵심 표현: It's been a pleasure working with you / Let's keep in touch / I'm going to miss everyone</description>
+<enclosure url="https://jongkownshin.github.io/rta-radio-7f3k9q2m/episodes/road-to-america-ep006.mp3" length="4388823" type="audio/mpeg"/><guid isPermaLink="false">rta-ep006</guid><pubDate>Fri, 18 Dec 2026 18:54:29 +0900</pubDate>
+<itunes:duration>547</itunes:duration><itunes:episode>6</itunes:episode></item><item><title>5화: The Paper Mountain</title><description>비자 서류 상자가 도착하고 김치는 그 위에서 잠든다. 인사팀 마리아와 첫 통화. 핵심 표현: Could you clarify? / Just to confirm / I'll keep you posted</description>
 <enclosure url="https://jongkownshin.github.io/rta-radio-7f3k9q2m/episodes/road-to-america-ep005.mp3" length="4442199" type="audio/mpeg"/><guid isPermaLink="false">rta-ep005</guid><pubDate>Thu, 17 Dec 2026 18:54:36 +0900</pubDate>
 <itunes:duration>554</itunes:duration><itunes:episode>5</itunes:episode></item><item><title>4화: Let's Talk About Money</title><description>합격 제안서를 받은 지호가 김치 앞에서 연습한 뒤 연봉 협상에 성공한다. 핵심 표현: I was hoping for something a little higher / Is there any flexibility? / That works for me</description>
 <enclosure url="https://jongkownshin.github.io/rta-radio-7f3k9q2m/episodes/road-to-america-ep004.mp3" length="4479063" type="audio/mpeg"/><guid isPermaLink="false">rta-ep004</guid><pubDate>Wed, 16 Dec 2026 18:54:59 +0900</pubDate>
