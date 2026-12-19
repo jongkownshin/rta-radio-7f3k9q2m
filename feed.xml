@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
-<channel><title>Road to America 퇴근길 영어 라디오</title><link>https://jongkownshin.github.io/rta-radio-7f3k9q2m/</link><language>ko</language><lastBuildDate>Fri, 18 Dec 2026 09:54:29 +0000</lastBuildDate>
+<channel><title>Road to America 퇴근길 영어 라디오</title><link>https://jongkownshin.github.io/rta-radio-7f3k9q2m/</link><language>ko</language><lastBuildDate>Sat, 19 Dec 2026 09:54:27 +0000</lastBuildDate>
 <description>매일 저녁 새 화. 영어 문장, 한국어 해석, 문법과 발음 해설.</description>
 <itunes:author>Road to America</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
 <itunes:image href="https://jongkownshin.github.io/rta-radio-7f3k9q2m/cover.jpg"/><itunes:category text="Education"/>
-<item><title>6화: Goodbye, Seoul Team</title><description>서울 회사 마지막 날 송별 점심. 프린터 농담과 김치를 위한 작은 카우보이 모자 선물. 핵심 표현: It's been a pleasure working with you / Let's keep in touch / I'm going to miss everyone</description>
+<item><title>7화: A Cat on a Plane</title><description>카우보이 모자를 쓴 김치와 함께 미국행 비행기. 김치가 가방에서 탈출해 통로를 걷는다. 핵심 표현: Would you mind if I ~? / I'd appreciate it if ~ / No worries</description>
+<enclosure url="https://jongkownshin.github.io/rta-radio-7f3k9q2m/episodes/road-to-america-ep007.mp3" length="4516503" type="audio/mpeg"/><guid isPermaLink="false">rta-ep007</guid><pubDate>Sat, 19 Dec 2026 18:54:26 +0900</pubDate>
+<itunes:duration>563</itunes:duration><itunes:episode>7</itunes:episode></item><item><title>6화: Goodbye, Seoul Team</title><description>서울 회사 마지막 날 송별 점심. 프린터 농담과 김치를 위한 작은 카우보이 모자 선물. 핵심 표현: It's been a pleasure working with you / Let's keep in touch / I'm going to miss everyone</description>
 <enclosure url="https://jongkownshin.github.io/rta-radio-7f3k9q2m/episodes/road-to-america-ep006.mp3" length="4388823" type="audio/mpeg"/><guid isPermaLink="false">rta-ep006</guid><pubDate>Fri, 18 Dec 2026 18:54:29 +0900</pubDate>
 <itunes:duration>547</itunes:duration><itunes:episode>6</itunes:episode></item><item><title>5화: The Paper Mountain</title><description>비자 서류 상자가 도착하고 김치는 그 위에서 잠든다. 인사팀 마리아와 첫 통화. 핵심 표현: Could you clarify? / Just to confirm / I'll keep you posted</description>
 <enclosure url="https://jongkownshin.github.io/rta-radio-7f3k9q2m/episodes/road-to-america-ep005.mp3" length="4442199" type="audio/mpeg"/><guid isPermaLink="false">rta-ep005</guid><pubDate>Thu, 17 Dec 2026 18:54:36 +0900</pubDate>
