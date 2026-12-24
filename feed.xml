@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
-<channel><title>Road to America 퇴근길 영어 라디오</title><link>https://jongkownshin.github.io/rta-radio-7f3k9q2m/</link><language>ko</language><lastBuildDate>Wed, 23 Dec 2026 09:54:36 +0000</lastBuildDate>
+<channel><title>Road to America 퇴근길 영어 라디오</title><link>https://jongkownshin.github.io/rta-radio-7f3k9q2m/</link><language>ko</language><lastBuildDate>Thu, 24 Dec 2026 09:55:30 +0000</lastBuildDate>
 <description>매일 저녁 새 화. 영어 문장, 한국어 해석, 문법과 발음 해설.</description>
 <itunes:author>Road to America</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
 <itunes:image href="https://jongkownshin.github.io/rta-radio-7f3k9q2m/cover.jpg"/><itunes:category text="Education"/>
-<item><title>11화: Eight Questions and a Sandwich</title><description>팀과의 첫 점심. 샌드위치 가게에서 5초에 질문 8개를 받고 얼어붙은 지호를 제스가 구해준다. 핵심 표현: Count me in / What do you recommend? / I'll have the same</description>
+<item><title>12화: The Shy Projector</title><description>대표 톰 앞에서 첫 발표. 프로젝터가 안 켜지지만 지호는 침착하게 발표를 마친다. 핵심 표현: Bear with me / To sum up / Any questions so far?</description>
+<enclosure url="https://jongkownshin.github.io/rta-radio-7f3k9q2m/episodes/road-to-america-ep012.mp3" length="4538199" type="audio/mpeg"/><guid isPermaLink="false">rta-ep012</guid><pubDate>Thu, 24 Dec 2026 18:55:28 +0900</pubDate>
+<itunes:duration>566</itunes:duration><itunes:episode>12</itunes:episode></item><item><title>11화: Eight Questions and a Sandwich</title><description>팀과의 첫 점심. 샌드위치 가게에서 5초에 질문 8개를 받고 얼어붙은 지호를 제스가 구해준다. 핵심 표현: Count me in / What do you recommend? / I'll have the same</description>
 <enclosure url="https://jongkownshin.github.io/rta-radio-7f3k9q2m/episodes/road-to-america-ep011.mp3" length="4193559" type="audio/mpeg"/><guid isPermaLink="false">rta-ep011</guid><pubDate>Wed, 23 Dec 2026 18:54:34 +0900</pubDate>
 <itunes:duration>523</itunes:duration><itunes:episode>11</itunes:episode></item><item><title>10화: The Fast Talkers</title><description>첫 팀 회의. 커피를 네 잔 마신 디자이너 제스가 너무 빨리 말한다. 핵심 표현: Could you say that again? / Let me make sure I understand / Can we circle back to that?</description>
 <enclosure url="https://jongkownshin.github.io/rta-radio-7f3k9q2m/episodes/road-to-america-ep010.mp3" length="4490007" type="audio/mpeg"/><guid isPermaLink="false">rta-ep010</guid><pubDate>Tue, 22 Dec 2026 18:54:47 +0900</pubDate>
